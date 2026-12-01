@@ -111,7 +111,7 @@ include(GNUInstallDirs)
 
 # Python
 message(STATUS "-------- Python detection -------------")
-find_package(Python COMPONENTS Interpreter Development NumPy)
+find_package(Python COMPONENTS Interpreter Development.Module NumPy)
 # Python module install location, consistent with the rest of the TRIQS stack
 # (BUILD_DEBIAN_PACKAGE may be set by the parent project). Not derived from
 # Python_SITEARCH, which points at dist-packages on Debian (see TRIQS/triqs#1022).
